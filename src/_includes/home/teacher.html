@@ -1,0 +1,46 @@
+<section class="team-section space-top space-extra-bottom">
+    <div class="container">
+        <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
+                <div class="title-area">
+                    <span class="sub-title">Our Expert Staff</span>
+                    <h2 class="sec-title">Most Dedicated Staff For Your Child</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Founder -->
+        <div class="row justify-content-center">
+            {% for tc in teachers_by_class.founder %}
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="team-card">
+                    <div class="team-img" data-mask-src="/assets/img/team/t-mask.png">
+                        <img height="500px" loading="lazy" src="{{ tc.image }}" alt="team">
+                    </div>
+                    <div class="team-info bg-smoke">
+                        <h4 class="team-title">{{ tc.name }}</h4>
+                        <span class="team-desig">{{ tc.title }}</span>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- School Secretary -->
+        <div class="row justify-content-center">
+            {% for tc in teachers_by_class.secretary %}
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="team-card">
+                    <div class="team-img" data-mask-src="/assets/img/team/t-mask.png">
+                        <img height="500px" loading="lazy" src="{{ tc.image }}" alt="team">
+                    </div>
+                    <div class="team-info bg-smoke">
+                        <h4 class="team-title">{{ tc.name }}</h4>
+                        <span class="team-desig">{{ tc.title }}</span>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>

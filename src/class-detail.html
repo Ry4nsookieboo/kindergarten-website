@@ -1,0 +1,144 @@
+---
+title: "Home"
+layout: "layout.html"
+pagination:
+  data: classes.list
+  size: 1
+  alias: cls
+permalink: "/class-detail/{{ cls.name | slugify }}.html"
+---
+
+<!--======== About Section ========-->
+<div class="breadcumb-wrapper" data-bg-src="/assets/img/bg/breadcrumb-bg-smoke.jpg">
+    <div class="container">
+        <div class="breadcumb-content">
+            <h1 class="breadcumb-title">{{ cls.name }}</h1>
+            <ul class="breadcumb-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Class Details</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--======== / About Section ========-->
+
+<!--======== Class Section ========-->
+<section class="class-section bg-smoke space-page">
+    <div class="container">
+        <div class="row gx-60">
+
+            <!-- class details -->
+            <div class="col-xl-8 col-lg-7">
+                <div class="class-details">
+                    <div class="row mb-35 class-big-img">
+                        <img src="{{ cls.image }}" alt="class">
+                    </div>
+
+
+                    <div class="service-content">
+                        <p>{{ cls.description | markdown | safe }}</p>
+                    </div>
+
+                    <!-- Teachers Section -->
+                    <h3 class="mb-35">Our Teachers</h3>
+                    <div class="row gy-30 mb-50">
+                        {% if cls.name == "Toddler Community" %}
+                        {% for teacher in teachers_by_class.toddlerCommunity %}
+                        <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="team-card">
+                                <div class="team-img" data-mask-src="/assets/img/team/t-mask.png">
+                                    <img height="400px" loading="lazy" src="{{ teacher.image }}" alt="team">
+                                    <div class="team-content">
+                                        <p class="team-text">{{ teacher.shortDescription }}</p>
+                                    </div>
+                                </div>
+                                <div class="team-info bg-smoke">
+                                    <h4 class="team-title">{{ teacher.name }}</h4>
+                                    <span class="team-desig">{{ teacher.title }}</span>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                        {% elif cls.name == "Casa dei Bambini" %}
+                        {% for teacher in teachers_by_class.casaDeiBambini %}
+                        <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="team-card">
+                                <div class="team-img" data-mask-src="/assets/img/team/t-mask.png">
+                                    <img height="400px" loading="lazy" src="{{ teacher.image }}" alt="team">
+                                    <div class="team-content">
+                                        <p class="team-text">{{ teacher.shortDescription }}</p>
+                                    </div>
+                                </div>
+                                <div class="team-info bg-smoke">
+                                    <h4 class="team-title">{{ teacher.name }}</h4>
+                                    <span class="team-desig">{{ teacher.title }}</span>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                        {% endif %}
+                    </div>
+
+                    <h3 class="mb-35">Daily Routine & Outcomes</h3>
+
+                    <div class="row gy-30 mb-50">
+                        {% include "schedule-detail.html" %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-xl-4 col-lg-5">
+                <aside class="sidebar-area class-sidebar">
+                    <div class="widget wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="class-info-wrap">
+                            <!-- <div class="info-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div class="info">
+                                    <h6 class="title">Start Date: </h6>
+                                    <span class="text">25 October, 2023</span>
+                                </div>
+                            </div> -->
+                            <div class="info-item">
+                                <i class="fas fa-user"></i>
+                                <div class="info">
+                                    <h6 class="title">Student Ages: </h6>
+                                    <span class="text">{{ cls.age }}</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-dollar" style="margin-left: 9px;"></i>
+                                <div class="info">
+                                    <h6 class="title">Monthly Fee: </h6>
+                                    <span class="text">{{ cls.price }}</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-dollar" style="margin-left: 9px;"></i>
+                                <div class="info">
+                                    <h6 class="title">Daily Fee: </h6>
+                                    <span class="text">{{ cls.dailyPrice }}</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <div class="info">
+                                    <h6 class="title">Class Time: </h6>
+                                    <span class="text">{{ cls.time }}</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-users"></i>
+                                <div class="info">
+                                    <h6 class="title">Class Size: </h6>
+                                    <span class="text">{{ cls.capacity }}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+</section>
+<!--======== / Class Section ========-->

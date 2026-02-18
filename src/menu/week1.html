@@ -1,0 +1,156 @@
+---
+title: 'Week 1 Menu'
+layout: 'layout.html'
+---
+
+<!--======== Breadcumb Section ========-->
+<div class="breadcumb-wrapper" data-bg-src="/assets/img/bg/breadcrumb-bg-smoke.jpg">
+    <div class="container">
+        <div class="breadcumb-content">
+            <h1 class="breadcumb-title">Week 1 Menu</h1>
+            <ul class="breadcumb-menu">
+                <li><a href="/">Home</a></li>
+                <li class="active">Week 1 Menu</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--======== / Breadcumb Section ========-->
+
+<!--======== Menu Detail Section ========-->
+<section class="menu-detail-section bg-light space-page">
+    <div class="container">
+        <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-xl-8 col-lg-9 col-md-10">
+                <div class="title-area mb-35">
+                    <span class="sub-title">Weekly Menu</span>
+                    <h2 class="sec-title">Week 1 Daily Food Menu</h2>
+                    <p class="sec-text">Our nutritious and balanced meals are carefully prepared to support children's growth and development.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daily Menu Layout - 3 rows -->
+        <div class="row justify-content-center">
+            <!-- Monday & Tuesday (Row 1) -->
+            <div class="col-lg-5 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="daily-menu-card bg-white p-4 rounded shadow-sm h-100">
+                    <h3 class="menu-day-title"><i class="fas fa-calendar-day text-primary me-2"></i>Monday</h3>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-sun text-warning me-2"></i>Morning Snack</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.monday.morning %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-cloud-sun text-info me-2"></i>Lunch</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.monday.lunch %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.2s">
+                <div class="daily-menu-card bg-white p-4 rounded shadow-sm h-100">
+                    <h3 class="menu-day-title"><i class="fas fa-calendar-day text-primary me-2"></i>Tuesday</h3>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-sun text-warning me-2"></i>Morning Snack</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.tuesday.morning %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-cloud-sun text-info me-2"></i>Lunch</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.tuesday.lunch %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wednesday & Thursday (Row 2) -->
+            <div class="col-lg-5 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="daily-menu-card bg-white p-4 rounded shadow-sm h-100">
+                    <h3 class="menu-day-title"><i class="fas fa-calendar-day text-primary me-2"></i>Wednesday</h3>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-sun text-warning me-2"></i>Morning Snack</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.wednesday.morning %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-cloud-sun text-info me-2"></i>Lunch</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.wednesday.lunch %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.4s">
+                <div class="daily-menu-card bg-white p-4 rounded shadow-sm h-100">
+                    <h3 class="menu-day-title"><i class="fas fa-calendar-day text-primary me-2"></i>Thursday</h3>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-sun text-warning me-2"></i>Morning Snack</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.thursday.morning %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-cloud-sun text-info me-2"></i>Lunch</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.thursday.lunch %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Friday (Row 3 - Centered) -->
+            <div class="col-lg-5 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="daily-menu-card bg-white p-4 rounded shadow-sm h-100">
+                    <h3 class="menu-day-title"><i class="fas fa-calendar-day text-primary me-2"></i>Friday</h3>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-sun text-warning me-2"></i>Morning Snack</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.friday.morning %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    <div class="menu-time-section mt-3">
+                        <h5><i class="fas fa-cloud-sun text-info me-2"></i>Lunch</h5>
+                        <ul class="list-unstyled ms-4">
+                            {% for item in week1.days.friday.lunch %}
+                            <li class="mb-2"><i class="fas fa-utensils text-success me-2"></i>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <a href="/" class="vs-btn style-1">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--======== / Menu Detail Section ========-->

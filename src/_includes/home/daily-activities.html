@@ -1,0 +1,253 @@
+
+
+<section id="daily-activities" class="daily-activities-section bg-light space">
+    <div class="container">
+        <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
+                <div class="title-area">
+                    <span class="sub-title">Daily Activities</span>
+                    <h2 class="sec-title">Explore Our Fun and Engaging Daily Activities</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row" data-slide-show="2" data-arrows="true">
+            <!-- Looping through the daily activities data -->
+            {% for activity in daily_activities %}
+            <!-- Single Activity -->
+            <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="activity-card">
+                    <div class="activity-img">
+                        <a href="#"><img height="500px" loading="lazy" src="{{ activity.image }}" alt="activity"></a>
+                    </div>
+                    <div class="activity-content">
+                        <h2 class="activity-title h4"><a href="#">{{ activity.name }}</a></h2>
+                        <p class="activity-description">{{ activity.description }}</p>
+                        <ul class="activity-info">
+                            <li>
+                                <p>Time:</p>
+                                <span>{{ activity.time }}</span>
+                            </li>
+                            <li>
+                                <p>Age Group:</p>
+                                <span>{{ activity.age_group }}</span>
+                            </li>
+                            <li>
+                                <p>Duration:</p>
+                                <span>{{ activity.duration }}</span>
+                            </li>
+                        </ul>
+                        <a href="/activity-detail/{{ activity.name | slugify }}" class="vs-btn style-1">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <!-- Daily Routine & Outcomes Section -->
+        <div class="row mt-5 justify-content-center">
+            <div class="col-lg-10">
+                <h3 class="text-center mb-4">{{ daily_activities.title }}</h3>
+                <h4 class="text-center mb-3">{{ daily_activities.class }}</h4>
+                <h5 class="text-center mb-3">{{ daily_activities.subtitle }}</h5>
+                <p class="text-center mb-4">{{ daily_activities.description }}</p>
+                
+                <!-- Activities in 2x2 grid with third box centered below -->
+                <div class="row justify-content-center">
+                    <!-- Morning Activities (Top Left) -->
+                    <div class="col-md-5 mb-4">
+                        <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-primary" style="border-left: 4px solid #4e84fa;">
+                            <h5 class="mb-3"><i class="fas fa-sun text-warning me-2"></i>{{ daily_activities.sections[0].title }}</h5>
+                            <ul class="list-unstyled ms-3">
+                                {% for activity in daily_activities.sections[0].activities %}
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-primary me-2"></i> {{ activity }}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Midday Activities (Top Right) -->
+                    <div class="col-md-5 mb-4">
+                        <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-success" style="border-left: 4px solid #28a745;">
+                            <h5 class="mb-3"><i class="fas fa-cloud-sun text-info me-2"></i>{{ daily_activities.sections[1].title }}</h5>
+                            <ul class="list-unstyled ms-3">
+                                {% for activity in daily_activities.sections[1].activities %}
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-2"></i> {{ activity }}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Afternoon Activities (Bottom Center) -->
+                    <div class="col-md-6 mb-4">
+                        <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-warning" style="border-left: 4px solid #ffc107;">
+                            <h5 class="mb-3"><i class="fas fa-moon text-secondary me-2"></i>{{ daily_activities.sections[2].title }}</h5>
+                            <ul class="list-unstyled ms-3">
+                                {% for activity in daily_activities.sections[2].activities %}
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-warning me-2"></i> {{ activity }}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Expected Outcomes (Single Row) -->
+                <div class="mt-5 mb-5">
+                    <h5 class="mb-4 text-center">Expected Outcomes by the end of the Toddler Program:</h5>
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-info" style="border-left: 4px solid #17a2b8;">
+                                <h5 class="mb-3 text-center"><i class="fas fa-star text-info me-2"></i>Key Outcomes</h5>
+                                <ul class="list-unstyled ms-3">
+                                    {% for outcome in daily_activities.outcomes %}
+                                    <li class="mb-2">
+                                        <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                                    </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Casa dei Bambini Section -->
+                <div class="border-top">
+                    <div class="row text-center justify-content-center">
+                        <div class="col-xl-8 col-lg-9 col-md-10">
+                            <div class="title-area mb-35">
+                                <span class="sub-title">{{ casa.title }}</span>
+                                <h2 class="sec-title">{{ casa.class }}</h2>
+                                <p class="sec-text">{{ casa.description }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                
+                <!-- Casa Activities Section -->
+                <div class="mt-5 pt-5 border-top">
+                    <div class="row text-center justify-content-center">
+                        <div class="col-xl-8 col-lg-9 col-md-10">
+                            <div class="title-area mb-35">
+                                <span class="sub-title">{{ casa_activities.title }}</span>
+                                <h2 class="sec-title">{{ casa_activities.class }}</h2>
+                                <p class="sec-text">{{ casa_activities.description }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Activities in 2x2 grid -->
+                    <div class="row justify-content-center mt-4">
+                        <!-- Morning Activities (Top Left) -->
+                        <div class="col-md-6 mb-4">
+                            <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-primary" style="border-left: 4px solid #4e84fa;">
+                                <h5 class="mb-3"><i class="fas fa-sun text-warning me-2"></i>{{ casa_activities.sections[0].title }}</h5>
+                                <ul class="list-unstyled ms-3">
+                                    {% for activity in casa_activities.sections[0].activities %}
+                                    <li class="mb-2">
+                                        <i class="fas fa-check-circle text-primary me-2"></i> {{ activity }}
+                                    </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Midday Activities (Top Right) -->
+                        <div class="col-md-6 mb-4">
+                            <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-success" style="border-left: 4px solid #28a745;">
+                                <h5 class="mb-3"><i class="fas fa-cloud-sun text-info me-2"></i>{{ casa_activities.sections[1].title }}</h5>
+                                <ul class="list-unstyled ms-3">
+                                    {% for activity in casa_activities.sections[1].activities %}
+                                    <li class="mb-2">
+                                        <i class="fas fa-check-circle text-success me-2"></i> {{ activity }}
+                                    </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Afternoon Activities (Bottom Left) -->
+                        <div class="col-md-6 mb-4">
+                            <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-warning" style="border-left: 4px solid #ffc107;">
+                                <h5 class="mb-3"><i class="fas fa-moon text-secondary me-2"></i>{{ casa_activities.sections[2].title }}</h5>
+                                <ul class="list-unstyled ms-3">
+                                    {% for activity in casa_activities.sections[2].activities %}
+                                    <li class="mb-2">
+                                        <i class="fas fa-check-circle text-warning me-2"></i> {{ activity }}
+                                    </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Age Outcomes (Bottom Right) - First Age Group as Preview -->
+                        <div class="col-md-6 mb-4">
+                            <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-info" style="border-left: 4px solid #17a2b8;">
+                                <h5 class="mb-3"><i class="fas fa-child text-info me-2"></i>{{ casa_activities.age_outcomes[0].age }}</h5>
+                                <ul class="list-unstyled ms-3">
+                                    {% for outcome in casa_activities.age_outcomes[0].outcomes %}
+                                    <li class="mb-2">
+                                        <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                                    </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Age Outcomes by Age (2x2 Grid) -->
+                    <div class="mt-5">
+                        <h5 class="mb-4 text-center">Academic Preparation & Developmental Outcomes by Age:</h5>
+                        <div class="row">
+                            <!-- Age 3 (Top Left) - Already shown above, so starting with Age 4 -->
+                            <div class="col-md-6 mb-4">
+                                <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-success" style="border-left: 4px solid #28a745;">
+                                    <h5 class="mb-3"><i class="fas fa-child text-success me-2"></i>{{ casa_activities.age_outcomes[1].age }}</h5>
+                                    <ul class="list-unstyled ms-3">
+                                        {% for outcome in casa_activities.age_outcomes[1].outcomes %}
+                                        <li class="mb-2">
+                                            <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Age 5 (Top Right) -->
+                            <div class="col-md-6 mb-4">
+                                <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-primary" style="border-left: 4px solid #4e84fa;">
+                                    <h5 class="mb-3"><i class="fas fa-child text-primary me-2"></i>{{ casa_activities.age_outcomes[2].age }}</h5>
+                                    <ul class="list-unstyled ms-3">
+                                        {% for outcome in casa_activities.age_outcomes[2].outcomes %}
+                                        <li class="mb-2">
+                                            <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Age 6 (Bottom) - Centered -->
+                            <div class="col-md-6 mb-4 mx-auto">
+                                <div class="daily-routine-card bg-white p-4 rounded shadow-sm h-100 border-left border-warning" style="border-left: 4px solid #ffc107;">
+                                    <h5 class="mb-3"><i class="fas fa-child text-warning me-2"></i>{{ casa_activities.age_outcomes[3].age }}</h5>
+                                    <ul class="list-unstyled ms-3">
+                                        {% for outcome in casa_activities.age_outcomes[3].outcomes %}
+                                        <li class="mb-2">
+                                            <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

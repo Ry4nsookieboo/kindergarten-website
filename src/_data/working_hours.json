@@ -1,0 +1,13 @@
+{
+  "short": "Mon - Fri 8:00am - 3:00pm",
+  "list": [
+    {
+      "day": "Mon - Fri",
+      "hours": "8 AM - 3 PM"
+    },
+    {
+      "day": "Sat - Sun",
+      "hours": "Closed"
+    }
+  ]
+}

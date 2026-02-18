@@ -1,0 +1,33 @@
+<section id="form" class="space container">
+    <h1 class="mb-4">Registration Form</h1>
+    <p class="mb-4">Please fill out the following form whether you’re signing up for a school event, a new class, or an
+        exciting program :</p>
+
+    <form action="https://formspree.io/f/mpwywlvj" method="POST" class="form-wrap">
+        <div class="mb-3">
+            <label for="name" class="form-label">Full Name </label>
+            <input type="text" id="name" name="name" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="address" class="form-label">Adress</label>
+            <input type="text" id="address" name="address" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="_replyto" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="4" class="form-control"></textarea>
+        </div>
+
+        <button type="submit" class="vs-btn style-1">Submit</button>
+    </form>

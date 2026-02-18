@@ -1,0 +1,25 @@
+{
+  "week": 2,
+  "days": {
+    "monday": {
+      "morning": ["Snack", "Quesadilla", "Jelly"],
+      "lunch": ["Meat Ball Soup", "Cheese Broccoli", "Salad Bar"]
+    },
+    "tuesday": {
+      "morning": ["Snack", "Pancake Almond Pumpkin"],
+      "lunch": ["Clear Soup", "Salad Bar", "Pasta Bolognaise"]
+    },
+    "wednesday": {
+      "morning": ["Snack", "Omelette", "Jelly"],
+      "lunch": ["Salad Bar", "Cauliflower Pizza", "Vegetable Soup"]
+    },
+    "thursday": {
+      "morning": ["Snack", "Yoghurt with Granola Chia"],
+      "lunch": ["Salad Bar", "Soup", "Chicken Satay", "White / Red Rice"]
+    },
+    "friday": {
+      "morning": ["Snack", "Pancake with Beef", "Jelly"],
+      "lunch": ["Salad Bar", "Soup", "Sweet Potato Gratin"]
+    }
+  }
+}

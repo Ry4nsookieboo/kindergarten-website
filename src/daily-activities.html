@@ -1,0 +1,75 @@
+---
+title: 'Daily Activities'
+layout: 'layout.html'
+data:
+  casa: casa_activities
+---
+
+<!--======== Breadcumb Section ========-->
+<div class="breadcumb-wrapper" data-bg-src="/assets/img/bg/breadcrumb-bg-smoke.jpg">
+    <div class="container">
+        <div class="breadcumb-content">
+            <h1 class="breadcumb-title">Daily Activities</h1>
+            <ul class="breadcumb-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Daily Activities</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--======== / Breadcumb Section ========-->
+
+<!--======== Daily Activities Section ========-->
+<section class="daily-activities-section bg-light space-page">
+    <div class="container">
+        <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-xl-8 col-lg-9 col-md-10">
+                <div class="title-area mb-35">
+                    <span class="sub-title">{{ daily_activities.title }}</span>
+                    <h2 class="sec-title">{{ daily_activities.class }}</h2>
+                    <p class="sec-text">{{ daily_activities.description }}</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daily Routine & Activities -->
+        <div class="row mb-50">
+            <div class="col-12 wow fadeInUp" data-wow-delay="0.2s">
+                <div class="vs-box bg-white p-40">
+                    <h3 class="mb-30">{{ daily_activities.subtitle }}</h3>
+                    
+                    {% for section in daily_activities.sections %}
+                    <div class="mb-30">
+                        <h4 class="mb-20">{{ section.title }}</h4>
+                        <ul class="vs-list list-style2">
+                            {% for activity in section.activities %}
+                            <li><i class="fas fa-check-circle text-theme"></i> {{ activity }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Expected Outcomes -->
+        <div class="row">
+            <div class="col-12 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="vs-box bg-white p-40">
+                    <h3 class="mb-30">Expected Outcomes</h3>
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <ul class="vs-list list-style1">
+                                {% for outcome in daily_activities.outcomes %}
+                                <li><i class="fas fa-star text-warning"></i> {{ outcome }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<!--======== / Daily Activities Section ========-->

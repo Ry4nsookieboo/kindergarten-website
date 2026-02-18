@@ -1,0 +1,41 @@
+
+{
+  "title": "OUTCOMES AND DAILY ROUTINE",
+  "class": "TODDLER CLASS",
+  "subtitle": "Daily Routine & Activities",
+  "description": "Our carefully curated program helps toddlers grow holistically through a balance of structured and unstructured activities:",
+  "sections": [
+    {
+      "title": "Morning Activities:",
+      "activities": [
+        "Circle Time: Singing, stories, and connection.",
+        "Practical Life Exercises: Pouring, scooping, and sorting to build coordination and independence.",
+        "Sensorial Exploration: Activities that refine senses and spark curiosity."
+      ]
+    },
+    {
+      "title": "Midday:",
+      "activities": [
+        "Snack & Meal Times: Learning to eat independently and enjoy nutritious meals.",
+        "Outdoor Play: Running, climbing, and nature exploration."
+      ]
+    },
+    {
+      "title": "Afternoon Activities (Full-Day Program):",
+      "activities": [
+        "Creative Play: Arts, crafts, and imaginative exploration.",
+        "Music & Movement: Dancing, clapping, and developing rhythm.",
+        "Calm Time: Opportunities for rest or quiet play."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Increased independence in dressing, eating, and toileting routines",
+    "Improved fine and gross motor coordination",
+    "Ability to follow simple instructions and express basic needs",
+    "Introduction to numbers, colors, and shapes through hands-on activities",
+    "Growing confidence in group settings and peer interactions",
+    "Development of empathy, sharing, and social awareness",
+    "Strengthened curiosity and a love of learning"
+  ]
+}

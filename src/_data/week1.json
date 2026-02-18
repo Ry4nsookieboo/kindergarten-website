@@ -1,0 +1,25 @@
+{
+  "week": 1,
+  "days": {
+    "monday": {
+      "morning": ["Snack", "Chia Pudding", "Dragon Fruit"],
+      "lunch": ["Salad Bar", "Nasi Goreng Ayam", "Soup"]
+    },
+    "tuesday": {
+      "morning": ["Snack", "Quesadilla Chicken / Beef", "Jelly"],
+      "lunch": ["Salad Bar", "Grilled Cauliflower with Cheese", "Soup"]
+    },
+    "wednesday": {
+      "morning": ["Snack", "Almond Pancake with Fruit Jam (Papaya / Pineapple)"],
+      "lunch": ["Salad Bar", "Grilled Chicken Meatball with Tomato Sauce", "Soup", "White / Red Rice"]
+    },
+    "thursday": {
+      "morning": ["Snack", "Hummus", "Jelly"],
+      "lunch": ["Salad Bar", "Soup", "Twisted Bread with Cheese and Broccoli"]
+    },
+    "friday": {
+      "morning": ["Snack", "Omelette with Cheese", "Jelly"],
+      "lunch": ["Salad Bar", "Soup", "Stir Fried Tofu"]
+    }
+  }
+}

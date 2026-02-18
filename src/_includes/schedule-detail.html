@@ -1,0 +1,70 @@
+<div class="wow fadeInUp" data-wow-delay="0.1s">
+    <div class="event-card">
+        <div class="event-content">
+            {% if cls.name == "Toddler Community" %}
+                <div class="event-title">{{ daily_activities.title }}</div>
+                <h4>{{ daily_activities.class }}</h4>
+                <h5>{{ daily_activities.subtitle }}</h5>
+                <p>{{ daily_activities.description }}</p>
+                
+                {% for section in daily_activities.sections %}
+                <div class="mt-4">
+                    <h5>{{ section.title }}</h5>
+                    <ul class="list-unstyled">
+                        {% for activity in section.activities %}
+                        <li class="mb-2">
+                            <i class="fas fa-check-circle text-primary me-2"></i> {{ activity }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+                
+                <div class="mt-4">
+                    <h5>Expected Outcomes by the end of the Toddler Program:</h5>
+                    <ul class="list-unstyled">
+                        {% for outcome in daily_activities.outcomes %}
+                        <li class="mb-2">
+                            <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            {% elif cls.name == "Casa dei Bambini" %}
+                <div class="event-title">{{ casa_activities.title }}</div>
+                <h4>{{ casa_activities.class }}</h4>
+                <h5>{{ casa_activities.subtitle }}</h5>
+                <p>{{ casa_activities.description }}</p>
+                
+                {% for section in casa_activities.sections %}
+                <div class="mt-4">
+                    <h5>{{ section.title }}</h5>
+                    <ul class="list-unstyled">
+                        {% for activity in section.activities %}
+                        <li class="mb-2">
+                            <i class="fas fa-check-circle text-primary me-2"></i> {{ activity }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+                
+                <div class="mt-4">
+                    <h5>Academic Preparation & Developmental Outcomes by Age:</h5>
+                    {% for age_outcome in casa_activities.age_outcomes %}
+                    <div class="mt-3">
+                        <h6>{{ age_outcome.age }}</h6>
+                        <ul class="list-unstyled ms-3">
+                            {% for outcome in age_outcome.outcomes %}
+                            <li class="mb-2">
+                                <i class="fas fa-star text-warning me-2"></i> {{ outcome }}
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>

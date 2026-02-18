@@ -1,0 +1,75 @@
+{
+  "title": "OUTCOMES AND DAILY ROUTINE",
+  "class": "CASA DE BAMBINI",
+  "subtitle": "Daily Routine Casa de Bambini",
+  "description": "Our Casa dei Bambini program provides a carefully prepared environment where children develop independence, concentration, and a love of learning:",
+  "sections": [
+    {
+      "title": "Morning Activities:",
+      "activities": [
+        "Independent Work Time: Children choose and focus on Montessori materials across practical life, sensorial, math, and language areas",
+        "Group Presentation or Circle Time: Topic-based discussion, cultural learning, or storytelling"
+      ]
+    },
+    {
+      "title": "Midday:",
+      "activities": [
+        "Lunch & Social Time: Eating together with friends and learning about nutrition and hygiene",
+        "Toothbrushing Routine: After lunch, children practice brushing their teeth independently as part of daily self-care habits",
+        "Outdoor Play: Unstructured physical activity to develop motor skills and teamwork"
+      ]
+    },
+    {
+      "title": "Afternoon Activities:",
+      "activities": [
+        "Creative Work Period: Art, science, cultural studies, or small group lessons",
+        "Quiet Reflection: Story time or independent reading and journaling",
+        "Closing Routine: Clean-up and end-of-day reflections"
+      ]
+    }
+  ],
+  "age_outcomes": [
+    {
+      "age": "Age 3:",
+      "outcomes": [
+        "Begins to develop independence and familiarity with the Montessori environment",
+        "Practices basic practical life skills such as pouring, cleaning, and dressing",
+        "Learns sounds of the alphabet through sandpaper letters",
+        "Matches objects by size, color, and shape",
+        "Learns numbers 1–5 and begins basic counting",
+        "Follows two-step instructions and participates in group routines"
+      ]
+    },
+    {
+      "age": "Age 4:",
+      "outcomes": [
+        "Expands vocabulary and begins phonetic awareness",
+        "Starts writing with moveable alphabet and tracing letters",
+        "Recognizes numbers 1–10 and begins sequencing and comparing quantities",
+        "Engages with sensorial materials for grading, matching, and sorting",
+        "Practices cultural activities like identifying continents or parts of plants",
+        "Begins taking leadership roles during classroom responsibilities"
+      ]
+    },
+    {
+      "age": "Age 5:",
+      "outcomes": [
+        "Reads simple phonetic words and begins forming sentences",
+        "Writes simple words and short sentences independently",
+        "Performs addition and subtraction using Montessori math materials",
+        "Understands concepts of time, seasons, and cultural geography",
+        "Demonstrates self-control, empathy, and group collaboration skills"
+      ]
+    },
+    {
+      "age": "Age 6:",
+      "outcomes": [
+        "Reads fluently and writes descriptive sentences",
+        "Completes complex math operations including multiplication and division",
+        "Conducts small science experiments and records findings",
+        "Creates stories and projects related to geography, biology, and history",
+        "Leads group discussions, resolves conflict respectfully, and helps younger peers"
+      ]
+    }
+  ]
+}
